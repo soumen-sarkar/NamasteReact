@@ -1,0 +1,65 @@
+ReactDOM.createRoot - To create root in DOM.
+React.createElement - To create element within ReactDOM
+
+Different between library & framework ?
+    Library can be injected in framework.
+    Framework can't be injected in Library.
+
+What is bundler ?
+    Bundler help to crete production ready package for application.
+    Ex. - Webpack, Vite, Parcel, Bable
+
+What bundler actual do ?
+    - Dev build
+    - Local server
+    - HMR (Hot Module Replacement)
+    - File watching algorithm (C++)
+    - Faster build by caching
+    - Image optimization
+    - Minified file
+    - Tree shaking - removed unused code
+
+Whats the different between tilde (~) and caret (^) in package.json ?
+    ^ new minor upgrage will done automatically.
+    ~ new mejor upgrage will done automatically.
+
+What is different between package & package-lock.json ?
+    package.json might have ~ or ^ of a version.
+    package-lock.json will keep track of exact version of package.
+
+React Components - // "rafce" will create a component automatically.
+    1) Class based component
+        Mount -> constructor -> render -> componentDidMount
+        Updating by setState() -> render -> componentDidUpdate
+        Unmount -> componentWillUnmount
+    2) Functional component
+        React hooks is just JavaScript function.
+        - useState()
+        - useEffect()
+        - useParam()
+
+        useState() - is for application state.
+        useEffect() - is started work after component render.
+        useParam() - is to get url param.
+        useContext() - is for global state.
+            -createContext - to create.
+            - <context>.provider - to update context
+
+Passing a argument in a function is props in React.
+Used array index as key is ANTI PATTERN.
+
+Named export is required {export_name} to import.
+Default export don't need {} to import.
+
+React used reconcilation algorithem which is called React Fiber also.
+React create a vartual DOM (JavaScript object) which is representation of actual DOM.    
+
+useEffect() - has three(3) state of render
+
+    1) useEffect(()=>{}) if no dependency array, it will called on every component render.
+    2) useEffect(()=>{},[]) if empty dependency array, it will called on initial component render.
+    3) useEffect(()=>{},[value]) if value on dependency array, it will called on updated value.
+        useEffect having return function under it will help to unmount. (Ex. setTimeOut()). 
+
+What is heigher-order component ?
+It take component as input & return component with enhance feature.

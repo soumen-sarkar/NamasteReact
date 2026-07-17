@@ -5,13 +5,27 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>React</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet"/>
+      <!-- Bootstrap 5.3 -->
+      <link href="bootstrap.min.css" rel="stylesheet"/>
+      <!-- all min css -->
+      <link rel="stylesheet" href="css/all.min.css"/>
     <link  href="style.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
-    <div id="root"></div>
+    <div id="root">
+        <h6>Not rendered!</h6>
+    </div>
     
-    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
-    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
-    <script src="./app.js"></script>
+    <!-- <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script> -->
+    <script type="module" src="./src/app.js"></script>
+
+    <!-- <script>
+        const headingElement = document.createElement("h1");
+        headingElement.innerHTML = "Hello World!";
+        const rootElement = document.getElementById("root");
+        rootElement.appendChild(headingElement);
+    </script> -->
 </body>
 </html>
